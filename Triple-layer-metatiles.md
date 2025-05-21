@@ -1,8 +1,5 @@
 This is an adaptation of the tutorial found on [the pokeemerald wiki](https://github.com/pret/pokeemerald/wiki/Triple-layer-metatiles). Most of the changes found in the original post can applied to pokefirered, however some changes are necessary.
 
-**NUM_TILES_PER_METATILE**
-At the time of writing, pokefirered does not have the `NUM_TILES_PER_METATILE` constant, and instead use magic numbers. My suggestion would be taking [this commit from GriffinR](https://github.com/pret/pokeemerald/commit/f55443656f2247226169ac16345432350b11bbaf) and either cherry-picking it or manually applying the changes.
-
 ## **DrawMetatile in `src/field_camera.c`**
 Fire Red is a little fucked up in that the top, middle, and bottom layers are not written to the background layers of 3, 2, and 1 respectively the same way it is in Emerald. Instead, it seems like layers 2 and 1 are switched. Like so:
 
